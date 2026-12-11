@@ -28,7 +28,7 @@ The software component of this system is distributed under the MIT license.
 To install and use the Dungeons & Dragons Fifth Edition system for Foundry Virtual Tabletop, simply paste the following
 URL into the **Install System** dialog on the Setup menu of the application.
 
-https://raw.githubusercontent.com/AstonRendar/las-torres-malditas-fvtt-system/master/system.json
+https://raw.githubusercontent.com/AstonRendar/las-torres-malditas-fvtt-system/5.2.x/system.json
 
 If you wish to manually install the system, you must clone or extract it into the `Data/systems/las-torres-malditas` folder. You
 may do this by cloning the repository or downloading a zip archive from the
