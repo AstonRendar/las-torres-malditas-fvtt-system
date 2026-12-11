@@ -1,4 +1,4 @@
-# Contributing to AstonRendar/las-torres-malditas
+# Contributing to AstonRendar/las-torres-malditas-fvtt-system
 
 Code and content contributions are accepted. Please feel free to submit issues to the issue tracker or submit merge requests for code/content changes. Approval for such requests involves code and (if necessary) design review by the Maintainers of this repo. Please reach out on the [Foundry Community Discord](https://discord.gg/foundryvtt) with any questions.
 
@@ -168,7 +168,7 @@ If either of these conditions are not met on the commit that tag points at, the 
 - The `system.json` file's `download` url must match the expected outcome of the release CI artifact. This should simply be changing version numbers in the url to match the release version.
 
 ```text
-https://github.com/AstonRendar/las-torres-malditas/releases/download/release-1.6.3/dnd5e-1.6.3.zip
+https://github.com/AstonRendar/las-torres-malditas-fvtt-system/releases/download/release-1.6.3/dnd5e-1.6.3.zip
                                                      └─ Tag Name ──┘     └─ V ─┘ (version)
 ```
 

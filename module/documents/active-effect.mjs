@@ -664,8 +664,8 @@ export default class ActiveEffect5e extends ActiveEffect {
     helpIconElement.classList.add("fa-solid", "fa-circle-question");
     const tooltipText = game.i18n.format("DND5E.ACTIVEEFFECT.AttributeKeyTooltip", {
       url: app.document.type === "enchantment"
-        ? "https://github.com/AstonRendar/las-torres-malditas/wiki/Enchantment"
-        : "https://github.com/AstonRendar/las-torres-malditas/wiki/Active-Effect-Guide"
+        ? "https://github.com/AstonRendar/las-torres-malditas-fvtt-system/wiki/Enchantment"
+        : "https://github.com/AstonRendar/las-torres-malditas-fvtt-system/wiki/Active-Effect-Guide"
     });
     Object.assign(helpIconElement.dataset, { tooltip: tooltipText, tooltipDirection: "RIGHT", locked: "" });
     const targetElement = html.querySelector("section:is([data-tab='effects'], [data-tab='changes']) .key");

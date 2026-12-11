@@ -27,13 +27,13 @@ const { argv } = yargs(hideBin(process.argv))
       alias: "r",
       describe: "The dnd5e repository.",
       type: "string",
-      default: "git@github.com:AstonRendar/las-torres-malditas.git",
+      default: "git@github.com:AstonRendar/las-torres-malditas-fvtt-system.git",
       requiresArg: true
     });
     yargs.option("url", {
       describe: "A public URL where releases are posted.",
       type: "string",
-      default: "https://github.com/AstonRendar/las-torres-malditas",
+      default: "https://github.com/AstonRendar/las-torres-malditas-fvtt-system",
       requiresArg: true
     });
   })

@@ -8,15 +8,15 @@ function _generateLinks() {
   links.classList.add("unlist", "links");
   links.innerHTML = `
     <li>
-      <a href="https://github.com/AstonRendar/las-torres-malditas/releases/latest" target="_blank">
+      <a href="https://github.com/AstonRendar/las-torres-malditas-fvtt-system/releases/latest" target="_blank">
         ${game.i18n.localize("DND5E.Notes")}
       </a>
     </li>
     <li>
-      <a href="https://github.com/AstonRendar/las-torres-malditas/issues" target="_blank">${game.i18n.localize("DND5E.Issues")}</a>
+      <a href="https://github.com/AstonRendar/las-torres-malditas-fvtt-system/issues" target="_blank">${game.i18n.localize("DND5E.Issues")}</a>
     </li>
     <li>
-      <a href="https://github.com/AstonRendar/las-torres-malditas/wiki" target="_blank">${game.i18n.localize("DND5E.Wiki")}</a>
+      <a href="https://github.com/AstonRendar/las-torres-malditas-fvtt-system/wiki" target="_blank">${game.i18n.localize("DND5E.Wiki")}</a>
     </li>
     <li>
       <a href="https://discord.com/channels/170995199584108546/670336046164213761" target="_blank">

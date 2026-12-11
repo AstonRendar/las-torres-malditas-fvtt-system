@@ -174,7 +174,7 @@ export default class AbilityScoreImprovementFlow extends AdvancementFlow {
     const result = await CompendiumBrowser.selectOne({ filters, tab: "feats" });
     if ( !result ) return;
 
-    // TODO: Remove this unnecessary check when https://github.com/AstonRendar/las-torres-malditas/issues/5139 is implemented
+    // TODO: Remove this unnecessary check when https://github.com/AstonRendar/las-torres-malditas-fvtt-system/issues/5139 is implemented
     const item = await fromUuid(result);
     const isValid = item.system.validatePrerequisites?.(this.advancement.actor, { showMessage: true });
     if ( isValid === true ) {

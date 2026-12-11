@@ -311,7 +311,7 @@ export default function PseudoDocumentMixin(Base) {
           const fd = new foundry.applications.ux.FormDataExtended(form);
           const createData = foundry.utils.mergeObject(data, fd.object, { inplace: false });
           if ( !createData.name?.trim() ) delete createData.name;
-          // TODO: Temp patch until advancement data is migrated (https://github.com/AstonRendar/las-torres-malditas/issues/5782)
+          // TODO: Temp patch until advancement data is migrated (https://github.com/AstonRendar/las-torres-malditas-fvtt-system/issues/5782)
           else if ( this.documentName === "Advancement" ) createData.title = createData.name;
           parent[`create${this.documentName}`](createData.type, createData);
         },
